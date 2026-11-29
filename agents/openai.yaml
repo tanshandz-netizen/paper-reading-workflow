@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Reading Workflow"
+  short_description: "Traceable paper reading and ChatGPT research notes"
+  default_prompt: "Use $paper-reading-workflow to organize my paper, local ChatGPT reading export, and research notes with traceable sources."
